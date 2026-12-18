@@ -1,23 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.program.af2wizard" name="LarsanWizard" version="2.1.3" provider-name="larsan9">
-  <requires>
-    <import addon="xbmc.python" version="3.0.0"/>
-  </requires>
-  <extension point="xbmc.service" library="service.py" start="login"/>
-  <extension point="xbmc.python.pluginsource" library="main.py">
-    <provides>executable</provides>
-  </extension>
-  <extension point="xbmc.addon.metadata">
-    <platform>all</platform>
-    <summary lang="es_ES">LarsanWizard: Arctic Fuse 2 + TMDb Helper + Alfa + Elementum</summary>
-    <description lang="es_ES">Instala Arctic Fuse 2, TMDb Helper, Alfa y Elementum, crea el menú (Búsqueda, Películas, Series) con 4 widgets por sección y enlaza TMDb Helper con Alfa para buscar la película o serie al hacer clic.</description>
-    <license>GPL-3.0-or-later</license>
-    <assets>
-      <icon>icon.png</icon>
-    </assets>
-  </extension>
-</addon>
 <addon id="plugin.program.larsanwizard" name="LarsanWizard" version="2.2.0" provider-name="larsan9">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
