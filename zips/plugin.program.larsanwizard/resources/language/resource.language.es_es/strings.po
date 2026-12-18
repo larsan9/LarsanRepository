@@ -1,0 +1,74 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es_ES\n"
+
+msgctxt "#30000"
+msgid "General"
+msgstr "General"
+
+msgctxt "#30001"
+msgid "Zip repo jurialmunkey (vacío = automático)"
+msgstr "Zip repo jurialmunkey (vacío = automático)"
+
+msgctxt "#30002"
+msgid "Zip repo Balandro (vacío = automático)"
+msgstr "Zip repo Balandro (vacío = automático)"
+
+msgctxt "#30003"
+msgid "URL de búsqueda de Balandro ({title_url}, {year}, {season}, {episode})"
+msgstr "URL de búsqueda de Balandro ({title_url}, {year}, {season}, {episode})"
+
+msgctxt "#30004"
+msgid "Zip repo Elementum (vacío = automático)"
+msgstr "Zip repo Elementum (vacío = automático)"
+
+msgctxt "#30010"
+msgid "Acciones"
+msgstr "Acciones"
+
+msgctxt "#30011"
+msgid "Instalar todo / completar lo que falte"
+msgstr "Instalar todo / completar lo que falte"
+
+msgctxt "#30012"
+msgid "Aplicar ajustes del skin (menú, blanco, detallado, sin asistente)"
+msgstr "Aplicar ajustes del skin (menú, blanco, detallado, sin asistente)"
+
+msgctxt "#30013"
+msgid "Crear jugador Balandro y ponerlo por defecto"
+msgstr "Crear jugador Balandro y ponerlo por defecto"
+
+msgctxt "#30014"
+msgid "Probar jugador Balandro"
+msgstr "Probar jugador Balandro"
+
+msgctxt "#30015"
+msgid "Diagnóstico del jugador Balandro"
+msgstr "Diagnóstico del jugador Balandro"
+
+msgctxt "#30016"
+msgid "Estado de lo instalado"
+msgstr "Estado de lo instalado"
+
+msgctxt "#30017"
+msgid "Copia de seguridad"
+msgstr "Copia de seguridad"
+
+msgctxt "#30018"
+msgid "Restaurar copia de seguridad"
+msgstr "Restaurar copia de seguridad"
+
+msgctxt "#30019"
+msgid "Restaurar menú anterior"
+msgstr "Restaurar menú anterior"
+
+msgctxt "#30020"
+msgid "Ver y exportar log"
+msgstr "Ver y exportar log"
+
+msgctxt "#30021"
+msgid "Diagnóstico del skin"
+msgstr "Diagnóstico del skin"
+
+# TMDb Helper: idioma de traducciones del reproductor

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.program.larsanwizard" name="LarsanWizard" version="2.5.0" provider-name="larsan9">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.service" library="service.py" start="login"/>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <summary lang="es_ES">LarsanWizard: Arctic Fuse 2 + TMDb Helper + Balandro + Elementum</summary>
+    <description lang="es_ES">Instala Arctic Fuse 2, TMDb Helper, Balandro y Elementum, crea el menú (Búsqueda, Películas, Series) con 4 widgets por sección y enlaza TMDb Helper con Balandro para buscar la película o serie al hacer clic y configura el idioma propio de TMDb Helper en Español (España).</description>
+    <license>GPL-3.0-or-later</license>
+    <source>https://github.com/larsan9/LarsanRepository</source>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>
