@@ -50,6 +50,7 @@ STABLE_REPO_ZIP_NAME = "repository.larsan.zip"
 ADDON_LABELS = {
     "repository.larsan": "Repositorio",
     "plugin.program.larsanwizard": "Programa de prueba",
+    "plugin.program.af2wizard": "LarsanWizard (Arctic Fuse 2, TMDb, Alfa)",
 }
 
 
