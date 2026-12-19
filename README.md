@@ -2,7 +2,7 @@
 
 Repositorio personal de addons para Kodi, mantenido por **larsan9**.
 
-Repo: `https://github.com/larsan9/LarsanRepository`
+Repo: `https://larsan9.github.io/LarsanRepository  `
 
 ## 📦 Instalación en Kodi
 
@@ -19,7 +19,7 @@ Repo: `https://github.com/larsan9/LarsanRepository`
 1. En Kodi: **Configuración → Administrador de archivos → Añadir fuente**.
 2. Introduce la URL raw de GitHub:
    ```
-   https:///larsan9/github.io/LarsanRepository/
+   https://larsan9.github.io/LarsanRepository/
    ```
 3. Ponle un nombre, por ejemplo `LarsanRepo`.
 4. Ve a **Complementos → Instalar desde archivo zip → LarsanRepo → repository.larsan.zip**.
