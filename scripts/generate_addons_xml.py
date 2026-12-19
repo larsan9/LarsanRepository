@@ -49,7 +49,7 @@ STABLE_REPO_ZIP_NAME = "repository.larsan.zip"
 # Etiqueta legible por addon_id, usada solo en home.html
 ADDON_LABELS = {
     "repository.larsan": "Repositorio",
-    "plugin.program.larsanwizard": "LarsanWizard (Arctic Fuse 2, TMDb, Alfa)",
+    "plugin.program.larsanwizard": "LarsanWizard (Arctic Fuse 2, TMDb, Balandro)",
 }
 
 
